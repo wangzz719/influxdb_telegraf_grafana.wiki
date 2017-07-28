@@ -1,0 +1,1 @@
+[Home](https://github.com/wangzz719/influxdb_telegraf_grafana/wiki)
